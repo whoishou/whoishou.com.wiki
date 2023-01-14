@@ -1,1 +1,10 @@
 Documenting different configs so i can recall how i did things at a later time
+
+
+To Do: ✔️ ❌
+
+* ✔️ Move images and media files to assets.whoishou.com 
+* ❌ Implement Gisgus https://github.com/whoishou/whoishou.com/issues/1
+* ❌ Image enhancement via Lambda function https://github.com/whoishou/whoishou.com/issues/3
+
+
