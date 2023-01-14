@@ -6,5 +6,6 @@ To Do: ✔️ ❌
 * ✔️ Move images and media files to assets.whoishou.com 
 * ❌ Implement Gisgus https://github.com/whoishou/whoishou.com/issues/1
 * ❌ Image enhancement via Lambda function https://github.com/whoishou/whoishou.com/issues/3
+* ✔️ Work out how to add featureimages loaded externally https://github.com/whoishou/whoishou.com/wiki/featureimage
 
 
