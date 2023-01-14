@@ -27,3 +27,8 @@ If you dont have featuredImagePreview defined, it will use featuredImage for bot
 If you only have featuredImagePreview then you will see it on the home page but not in the post itself.
 
 Still working out what dimensions this functionality uses as it seems to crop images
+--
+Update:
+Tried resizing height to 840 but it looks the same
+![image](https://user-images.githubusercontent.com/39599678/212499451-bad94912-1c44-4251-abee-5ea2811bb774.png)
+should dig into the css to see how its reformating the images
