@@ -1,0 +1,1 @@
+Documenting different configs so i can recall how i did things at a later time
